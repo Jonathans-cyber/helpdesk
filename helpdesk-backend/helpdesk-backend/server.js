@@ -10,14 +10,17 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-app.use("/auth", authRoutes);
-app.use("/users", userRoutes);
-app.use("/cases", caseRoutes);
-app.use("/reports", reportRoutes);
+app.use("/api/auth", authRoutes);
+app.use("/api/users", userRoutes);
+app.use("/api/cases", caseRoutes);
+app.use("/api/reports", reportRoutes);
 
 app.get("/", (req, res) => {
-    res.json({ message: "Helpdesk API funcionando correctamente" });
+  res.json({ message: "Helpdesk API funcionando correctamente" });
 });
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`Servidor iniciado en puerto ${PORT}`));
+app.listen(PORT, () =>
+  console.log(`Servidor iniciado en puerto ${PORT}`)
+);
+
