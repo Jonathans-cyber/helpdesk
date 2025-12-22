@@ -2,8 +2,8 @@
   {
     "id": "1",
     "name": "Admin",
-    "email": "admin@system.com",
-    "password": "admin123",
+    "email": "admin@mail.com",
+    "password": "1234",
     "role": "admin"
   }
 ]
